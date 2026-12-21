@@ -1,6 +1,6 @@
 {
   "eventRevelations": "53977",
-  "eventStock": "4747",
+  "eventStock": "4462",
   "tickets": "0",
   "box1000": "0",
   "orb500": "1",
@@ -10,6 +10,6 @@
   "box4": "0",
   "box2": "0",
   "c2box": "0",
-  "battlePass": true,
+  "battlePass": false,
   "pcRoom": false
 }
